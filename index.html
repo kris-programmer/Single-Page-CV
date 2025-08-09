@@ -7,11 +7,114 @@
       name="description"
       content="This page is a CV showing my progress in HTML"
     />
+    <meta name="keywords" content="HTML, CV, Practice" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Open Graph tags -->
+    <meta
+      property="og:title"
+      content="Kristian Bojkov - Junior Frontend Developer"
+    />
+    <meta property="og:description" content="A single-page CV template" />
+    <meta property="og:image" content="favicon.png" />
+    <meta property="og:url" content="https://example.com/cv" />
+    <meta property="og:type" content="website" />
+
     <title>Single Page CV</title>
     <link rel="icon" href="favicon.png" type="image/x-icon" />
+    <style>
+      p {
+        margin-bottom: -10px;
+      }
+      h3 {
+        margin-bottom: -10px;
+      }
+      body {
+        font-family: "Arial", sans-serif;
+        border: 2px solid #333;
+        padding: 40px;
+        width: 35%;
+
+        margin: 0 auto;
+        margin-top: 20px;
+        margin-bottom: 20px;
+      }
+    </style>
   </head>
+
   <body>
-    <h1>Kristian Bojkov</h1>
-    <p>Junior Frontend Developer</p>
+    <header>
+      <br />
+      <hr style="border-top: 3px solid #000; width: 75%; margin-left: 0" />
+      <h1>Kristian Bojkov</h1>
+      <p style="color: green">Junior Frontend Developer</p>
+      <br />
+      <p>123 Your Street</p>
+      <p>Your city, ST 12345</p>
+      <p>(123) 456-7890</p>
+      <p>no_reply@example.com</p>
+    </header>
+
+    <br />
+
+    <main>
+      <section>
+        <h2 style="color: green">Skills</h2>
+        <article>
+          <p>
+            HTML, CSS, JavaScript, Accessibility, Figma to Design, Responsive
+            Web Design,<br />
+            Technical Writing, Presentation
+          </p>
+        </article>
+      </section>
+
+      <br />
+
+      <section>
+        <h2 style="color: green">Education</h2>
+        <article>
+          <h3 style="color: royalblue">School Name, Location - Degree</h3>
+          <p>Month 20xx to Month 20xx</p>
+          <p>List of exciting things you did at university</p>
+        </article>
+      </section>
+
+      <br />
+
+      <section>
+        <h2 style="color: green">Experience</h2>
+
+        <article>
+          <h3 style="color: royalblue">Company Name, Location - Job Title</h3>
+          <p>Month 20xx to Month 20xx</p>
+          <ul>
+            <li>List of achievements</li>
+            <li>List of achievements</li>
+            <li>List of achievements</li>
+          </ul>
+          <p>Skills: List of skills used or gained at this company</p>
+        </article>
+        <br />
+        <article>
+          <h3 style="color: royalblue">Company Name, Location - Job Title</h3>
+          <p>Month 20xx to Month 20xx</p>
+          <ul>
+            <li>List of achievements</li>
+            <li>List of achievements</li>
+            <li>List of achievements</li>
+          </ul>
+          <p>Skills: List of skills used or gained at this company</p>
+        </article>
+      </section>
+    </main>
+
+    <br />
+    <footer>
+      <section>
+        <h4 style="color: green">Across the Internet</h4>
+        <p>Add you LinkedIn, GitHub profile links</p>
+      </section>
+    </footer>
   </body>
 </html>
